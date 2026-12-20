@@ -83,6 +83,4 @@ Example request body for `POST /notes` (send the header `Authorization: Bearer <
 { "title": "Shopping", "content": "Milk, eggs", "color": 4294967295 }
 ```
 
-## Credits
 
-Based on the Spring Boot crash course by Philipp Lackner (PL Coding).
